@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#071b33">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Питон">
+  <meta name="description" content="Замораживай снеговиков, открывай кейсы и продержись до полуночи. Играй на телефоне или компьютере.">
+  <title>Новогодний Питон</title>
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="manifest" href="app.webmanifest">
+  <link rel="preload" href="sprint.jpg" as="image">
+  <link rel="preload" href="title.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="start.css">
+</head>
+<body>
+  <canvas id="glcanvas" tabindex="0" aria-label="Новогодний Питон. Игровое поле"></canvas>
+  <aside id="narrow" hidden>
+    <strong>Новогодний Питон</strong>
+    <p>Разверни окно для широкого обзора</p>
+    <button id="expand" hidden>На весь экран</button>
+  </aside>
+  <main id="intro">
+    <div class="snow" aria-hidden="true"></div>
+    <section>
+      <h1><span>Новогодний</span><strong>Питон</strong></h1>
+      <div class="actions">
+        <button id="start" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4Q5 1 8 2.5L21 10Q24 12 21 14L8 21.5Q5 23 5 20Z"/></svg><span>Играть</span></button>
+        <div id="progress" role="status"><div id="status">Загружаем игру…</div><div class="bar"><i></i></div></div>
+        <p id="failure" role="alert"></p>
+        <noscript>Для запуска игры включи JavaScript.</noscript>
+      </div>
+    </section>
+  </main>
+  <script src="gl.js"></script>
+  <script src="controls.js"></script>
+  <script src="profile.js"></script>
+  <script src="sound.js"></script>
+  <script src="start.js"></script>
+</body>
+</html>

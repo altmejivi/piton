@@ -1,0 +1,11 @@
+{
+  "name": "Новогодний Питон",
+  "short_name": "Питон",
+  "lang": "ru",
+  "display": "standalone",
+  "orientation": "landscape",
+  "start_url": "./",
+  "background_color": "#071b33",
+  "theme_color": "#071b33",
+  "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]
+}
